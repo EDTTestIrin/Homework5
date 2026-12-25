@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aa366c07-94b3-4bf7-9c2c-dafbd96e05f7">
+  <name>Homework5</name>
+  <synonym>
+    <key>ru</key>
+    <value>Homework5</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="6b208565-b55d-4fd2-89ca-8d842371b213"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="ae12f1a4-151f-4efa-98da-14b9719282b5"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="9a19fb34-6ea4-4b9e-8ee2-46c607f01b03"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="5e44eecb-2d66-46e0-9744-7ae94fd00ab9"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="20bd3f4e-5bd0-4cf9-8a3b-cc13cd825a45"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="868b78ae-7c6d-4eb9-a23e-b451611d7437"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="48abee6d-7c90-4b2e-9ad2-483e56b014a1"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="947f5005-0262-4cd1-a54a-3b41360ae545">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <catalogs>Catalog.Товары</catalogs>
+  <documents>Document.Продажа</documents>
+</mdclass:Configuration>
